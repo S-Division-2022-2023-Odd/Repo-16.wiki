@@ -7,14 +7,14 @@ The poojari bot is such a bot that can perform Pooja .bot which is usually help 
 
 🖇 COMPONENTS 
 
-1.Sensors
-2.Effectors
-3.control system
-4.manipulators
-5.Feedback device
-6.Servos
-7.Power supply
-8.Motors
+1.  Sensors
+2.  Effectors
+3.  control system
+4.  manipulators
+5.  Feedback device
+6.  Servos
+7.  Power supply
+8.  Motors
 
 
 🔗 WORKING PRINCIPLE 
