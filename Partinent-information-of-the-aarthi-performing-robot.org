@@ -12,6 +12,7 @@ Robotics is a branch of engineering that involves the conception, design, manufa
 2)Controllers 🦿
 3) robatic arm 
 4) locomotive. Devices 
+4)   Dc motor
 5) feed back devices ...etc 
 
 *3 Working Principal:-
