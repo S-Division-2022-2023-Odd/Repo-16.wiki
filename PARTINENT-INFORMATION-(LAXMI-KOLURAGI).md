@@ -11,3 +11,4 @@ Components:-
 Working principle:-
 Mechanism:-The Scott Russell mechanism is a device that is used to convert rotatary motion into linear motion, or vice versa. It consists of a link that is connected at one end to a rotating input shaft and at other end to a sliding output block. As the input shaft rotates, the coupling rod moves back and forth in a straight path as well. The above mechanism is used to place wood in the yagna kundala. To pour ghee we will be using rotator mechanism.
 
+https://youtu.be/IIr1PM-aCYA
