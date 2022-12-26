@@ -21,6 +21,3 @@ An automatic tilak machine, also known as a tilak dispenser or tilak robot, is a
 
 ⛓ MECHANISM 
 
-The Slider Crank mechanism is a particular four-bar linkage configuration that converts linear motion to rotational or vice versa.The rotational of the Crank drives the linear movement to slider,or the expansion of gases against a sliding piston in a cylinder can drive the rotation of the Crank.
-
-https://en.m.wikipedia.org/wiki/Slider-crank_linkage
