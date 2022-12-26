@@ -1,4 +1,4 @@
- Activity 3:- Morphological chart
+C. Morphological chart
  
 ![image](https://user-images.githubusercontent.com/120092563/209467691-e26789f0-be8d-4655-8bde-2134ed1cb7b8.png)
 
