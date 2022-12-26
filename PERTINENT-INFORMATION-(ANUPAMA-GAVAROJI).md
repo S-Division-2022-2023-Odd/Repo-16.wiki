@@ -21,3 +21,6 @@ An automatic tilak machine, also known as a tilak dispenser or tilak robot, is a
 
 ⛓ MECHANISM 
 The stamping machine mechanism is based on the slider-crank mechanism. The basic nature of this mechanism and the relative motion of the parts can be described. In this mechanism, there are 3 fixed links, 3 movable links, and a crank wheel that moves circularly.
+
+
+https://youtu.be/5GjGwBUTIOU
