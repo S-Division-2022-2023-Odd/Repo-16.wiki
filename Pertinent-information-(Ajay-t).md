@@ -1,11 +1,28 @@
 Name : Ajay Rajendra Totakar
 Roll no : 1918
 
+DESCRIPTION :
+An automatic tilak machine, also known as a tilak dispenser or tilak robot, is a device that automatically applies a tilak, or a traditional Hindu mark on the forehead, to a person. Tilaks are typically made of materials such as sandalwood paste, kumkum (red powder), or vermilion and are applied as a symbol of blessing, devotion, or respect.
 
-     What is robot?
-     a machine capable of carrying out a complex series of actions automatically, especially one programmable by a computer.
+An automatic tilak machine typically consists of a robotic arm or other mechanism for applying the tilak, a dispenser for the tilak material, and a control system to coordinate the movement of the arm and dispensing of the tilak material. The machine may also include sensors to detect the presence of a person and to ensure accurate application of the tilak. Automatic tilak machines are often used at temples and other religious sites to allow worshippers to receive a tilak without requiring the assistance of a human pujari (priest).
 
-     A robot performing all the pujas and rituals to an Ayyappa idol in the same way a priest does in the temple! Now, suspend your imagination. For, 
+COMPONENTS :
+SENSORS
+MOTORS
+AURDINO BOARD
+FIBRE STICKS
+STAMPS
+TILAKS
+
+MECHANISM
+The stamping machine mechanism is based on the slider-crank mechanism. The basic nature of this mechanism and the relative motion of the parts can be described. In this mechanism, there are 3 fixed links, 3 movable links, and a crank wheel that moves circularly
+
+
+LINK
+https://youtu.be/5GjGwBUTIOU
+
+
+A robot performing all the pujas and rituals to an Ayyappa idol in the same way a priest does in the temple! Now, suspend your imagination. For, 
      this is reality. A reality that dates back to three decades much before Malayalees had come to terms with the word ‘robotics.’ You’ve got to hand it 
      to V S Sabu, 58, who developed reportedly the first autonomous robot in the country in his R&D lab in 1987 for educational purposes. The invention 
      was acknowledged and lauded by the office of the then Prime Minister Rajiv Gandhi and the Technical Department of Education, Kerala. 
@@ -29,7 +46,4 @@ Roll no : 1918
      * Unlike humans, robots don't get bored.
      * Until they wear out, they can do the same thing again and again.
      * They can be very accurate – to fractions of an inch (as is needed for example in manufacturing of microelectronics)
-      
-       
-
-      
+    
