@@ -1,6 +1,6 @@
 POOJARI BOT
 
-Discription:-A robot is a type of automated machine that can execute specific tasks with little or no human intervention and with little or no human intervention and with speed and precision.The field of robotics,which deals with robot design,engineering and operation,has advanced remarkably in the last 50 years.
+Discription:-A robot is a type of automated machine that can execute specific tasks with little or no human intervention and with little or no human intervention and with speed and precision.The field of robotics,which deals with robot design,engineering and operation,has advanced remarkably in the last 50 years.Yagna refers in Hinduism to any ritual done infront of a sacred fire,often with mantras...wherein wood is placed along with oily seeds and other combustion.
 
 Components:-
 * Sensor
