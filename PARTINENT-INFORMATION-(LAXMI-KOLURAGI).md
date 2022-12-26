@@ -9,6 +9,6 @@ Components:-
 * Controller
 
 Working principle:-
-Mechanism:-Rotation can be converted into linear motion via a screw and nut system assembled on the motor shaft.There are two main types of screw and nut system;ball screw and lead screw.A ball screw operates on rolling contact between the nut and a screw.The ball is recirculated along a helical groove.The rolling components keep friction low,while allowing high efficiency greater than 90 percent along with a high load capability.
+Mechanism:-
 
 https://youtu.be/ut4PByW7cHs
