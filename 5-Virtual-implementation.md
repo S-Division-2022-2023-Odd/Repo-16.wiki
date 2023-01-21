@@ -1,6 +1,7 @@
 #Circuit diagram
 
-![image](https://user-images.githubusercontent.com/120092563/213874010-dc45ceb0-ff2e-4b6d-b525-d8b224b9a155.png)
+![image](https://user-images.githubusercontent.com/120092563/213879591-bc28dd97-2cef-4c79-a85b-fb229039fc78.png)
+
 
 #Bill of material
 |Sl no| Components| Description| Quantity| Price|
