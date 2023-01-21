@@ -18,3 +18,10 @@ Bill of material
 13|USB cable|    |1|   |
 14|Battery|12v|1|    |
 15|
+
+
+Flow chart
+
+![image](https://user-images.githubusercontent.com/120092563/213870457-7c7941ff-66a4-45a2-a41b-6be70773e2fa.png)
+![image](https://user-images.githubusercontent.com/120092563/213870488-1aece0c7-7438-4bcc-8cb0-a952ff459992.png)
+
