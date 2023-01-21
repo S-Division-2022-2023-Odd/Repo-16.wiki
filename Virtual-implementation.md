@@ -1,8 +1,8 @@
-Circuit diagram
+#Circuit diagram
 ![image](https://user-images.githubusercontent.com/120092563/213871320-d971dff4-9881-4f5b-9a0f-96638a3ec548.png)
 
 
-Bill of material
+#Bill of material
 |Sl no| Components| Description| Quantity| Price|
 |-----|-----------|------------|---------|------|
 01|Foam sheet|      |     1 |      |
@@ -21,10 +21,12 @@ Bill of material
 12|Nuts|  |  25   |   |
 13|USB cable|    |1|   |
 14|Battery|12v|1|    |
-15|
+15|LED|  | 1|   |
+16|Resistance|   | 1  |    |
+17|Bread Board|   |  1|    |
 
 
-Flow chart
+#Flow chart
   
 
 ![image](https://user-images.githubusercontent.com/120092563/213870927-ff7e1a1c-d09b-42c5-9f0f-d3a4619cccdf.png)
