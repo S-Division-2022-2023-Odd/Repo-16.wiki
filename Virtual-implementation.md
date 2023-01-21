@@ -14,7 +14,7 @@ Bill of material
 |  |      | 10cm|1|   |
 |  |      |  3cm|1|   |
 11|Table|       | 2  |   |
-12|Nuts|  |     |   |
+12|Nuts|  |  25   |   |
 13|USB cable|    |1|   |
 14|Battery|12v|1|    |
 15|
