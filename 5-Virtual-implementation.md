@@ -13,9 +13,8 @@
 ![image](https://user-images.githubusercontent.com/120092563/213916081-e2c60cd4-3b0a-4a96-9677-7f67ef2a4f8d.png)
 
 3 Dc motor
+
 ![image](https://user-images.githubusercontent.com/120092563/213916225-cff19c34-abde-4f7c-9acb-b99e2cf748b2.png)
-
-
 
 
 #Circuit diagram
@@ -24,27 +23,22 @@
 
 
 #Bill of material
-|Sl no| Components| Description| Quantity| Price|
-|-----|-----------|------------|---------|------|
-01|Foam sheet|      |    1 |      |
-02|Acrylic sheet|     |   1  |     |
-03|Ir senser|      |   1   |       |
-04|DC Motor|      |  1    |     |
-05|2 Relay modal|     |   1  |     |
-06|Arduino mega 2560|  |  1   |1300/-|
-07|Jumper wire| Male to female| 7  |  |            
-08|Drum|    |   1  |   |
-09|Stick|   |  1   |   |
-10|Linkers|  6cm|1|   |
-|  |      | 10cm|1|   |
-|  |      |  3cm|1|   |
-11|Table|       | 2  |   |
-12|Nuts|  |  25   |   |
-13|USB cable|    |1|   |
-14|Battery|12v|1|    |
-15|LED|  | 1|   |
-16|Resistance|   | 1  |    |
-17|Bread Board|   |  1|    |
+|Sl no| Components| Description| Quantity|
+|-----|-----------|------------|---------|
+|01|Foam sheet| 1 ft x 1 ft  |    1 |      
+|02|Acrylic sheet|1 ft x 1 ft    |   1  | 
+|03|Ir senser|      |   1   |     
+|04|DC Motor|     |  1    |
+|05|2 Relay modal|     |   1  |  
+|06|Arduino mega 2560|  |  1   |
+|07|Jumper wire| Male to female| 15 |         
+|08|Linkers|  6cm,10cm &3cm|3|  
+|09|Nuts|  |  25   |   
+|10|USB cable|    |1|  
+|11|Adaptor|12v|1|   
+|12|LED|  | 1|   
+|13|Resistor|   | 1  | 
+|14|Bread Board|   |  1|   
 
 
 #Flow chart
