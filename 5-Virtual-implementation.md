@@ -27,9 +27,9 @@
 |-----|-----------|------------|---------|
 |01|Foam sheet| 1 ft x 1 ft  |    1 |      
 |02|Acrylic sheet|1 ft x 1 ft    |   1  | 
-|03|Ir senser|      |   1   |     
+|03|Ir sensor|      |   1   |     
 |04|DC Motor|     |  1    |
-|05|2 Relay modal|     |   1  |  
+|05|2 Relay module|     |   1  |  
 |06|Arduino mega 2560|  |  1   |
 |07|Jumper wire| Male to female| 15 |         
 |08|Linkers|  6cm,10cm &3cm|3|  
