@@ -1,3 +1,21 @@
+#3D modeling for casing unit
+
+1 Linkers
+
+![image](https://user-images.githubusercontent.com/120092563/213915409-e471a614-aed3-401f-a6c7-4d96f3148e47.png)
+![image](https://user-images.githubusercontent.com/120092563/213915498-5309a9c4-7dd1-45e9-8b2f-dfb79a22aca2.png)
+![image](https://user-images.githubusercontent.com/120092563/213915553-f4c7f85d-98a2-4bb7-809d-1be34b7aa4df.png)
+![image](https://user-images.githubusercontent.com/120092563/213916154-4aca8055-5fc5-48f5-8d61-018069a3d3d1.png)
+
+2 Stands
+
+![image](https://user-images.githubusercontent.com/120092563/213916003-763cec7d-e1e4-4cb7-8fdf-64bbe1ce7731.png)
+![image](https://user-images.githubusercontent.com/120092563/213916081-e2c60cd4-3b0a-4a96-9677-7f67ef2a4f8d.png)
+![image](https://user-images.githubusercontent.com/120092563/213916225-cff19c34-abde-4f7c-9acb-b99e2cf748b2.png)
+
+
+
+
 #Circuit diagram
 
 ![image](https://user-images.githubusercontent.com/120092563/213879591-bc28dd97-2cef-4c79-a85b-fb229039fc78.png)
@@ -6,7 +24,7 @@
 #Bill of material
 |Sl no| Components| Description| Quantity| Price|
 |-----|-----------|------------|---------|------|
-01|Foam sheet|      |     1 |      |
+01|Foam sheet|      |    1 |      |
 02|Acrylic sheet|     |   1  |     |
 03|Ir senser|      |   1   |       |
 04|DC Motor|      |  1    |     |
