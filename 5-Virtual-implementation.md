@@ -11,6 +11,8 @@
 
 ![image](https://user-images.githubusercontent.com/120092563/213916003-763cec7d-e1e4-4cb7-8fdf-64bbe1ce7731.png)
 ![image](https://user-images.githubusercontent.com/120092563/213916081-e2c60cd4-3b0a-4a96-9677-7f67ef2a4f8d.png)
+
+3 Dc motor
 ![image](https://user-images.githubusercontent.com/120092563/213916225-cff19c34-abde-4f7c-9acb-b99e2cf748b2.png)
 
 
