@@ -17,11 +17,6 @@ Rated RPM at 12V | Rated Torque in Kg-cm at 12V
 We will use the motor of 60RPM
 
 6.2 Battery sizing
-Sl.no	Components	Quantities	Operating voltage	Operating current of each component	Total current
-01	DC geared motors	1	12V	300mA	300×1= 300mA
-02	Arduino mega 2560	1	5V	100mA	100×1=100mA
-03	LED lighting	1	3.6v	30mA	30x1=30mA
-12V	5V
-300mA = 0.3A	130mA = .13A
+Sl.no | Components | Quantities	
 
 
