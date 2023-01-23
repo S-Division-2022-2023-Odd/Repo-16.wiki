@@ -1,2 +1,0 @@
-Motor sizing
-Battery sizing 
