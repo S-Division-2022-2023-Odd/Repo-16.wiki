@@ -17,6 +17,5 @@ Rated RPM at 12V | Rated Torque in Kg-cm at 12V
 We will use the motor of 60RPM
 
 6.2 Battery sizing
-Sl.no | Components | Quantities	
 
 
