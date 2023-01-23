@@ -16,6 +16,11 @@
 
 ![image](https://user-images.githubusercontent.com/120092563/213916225-cff19c34-abde-4f7c-9acb-b99e2cf748b2.png)
 
+4 Assembled design
+
+![image](https://user-images.githubusercontent.com/120092563/214084131-32cadbcb-0942-4980-a024-e707c01149a5.png)
+
+
 
 #Circuit diagram
 
