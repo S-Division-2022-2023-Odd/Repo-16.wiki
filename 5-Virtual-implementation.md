@@ -16,15 +16,17 @@
 
 ![image](https://user-images.githubusercontent.com/120092563/213916225-cff19c34-abde-4f7c-9acb-b99e2cf748b2.png)
 
-### 4 Assembled design
+### 4 Assembled links
 
 ![image](https://user-images.githubusercontent.com/120092563/214084131-32cadbcb-0942-4980-a024-e707c01149a5.png)
 
-### Assembled design
+### 5 Assembled design1
 
 ![3d pic](https://user-images.githubusercontent.com/120099142/215769032-8a785dcd-a6a2-4cf6-bfb7-5d12dc62d8ee.png)
 
+### 6 Assembled design2
 
+![3d pic2](https://user-images.githubusercontent.com/120099142/215769790-52e80911-2a68-476c-ba44-6dd6e6954793.png)
 
 ### Circuit diagram
 
