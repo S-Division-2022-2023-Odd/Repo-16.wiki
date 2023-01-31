@@ -9,8 +9,9 @@
 
 ### 2 Stands
 
-![image](https://user-images.githubusercontent.com/120092563/213916003-763cec7d-e1e4-4cb7-8fdf-64bbe1ce7731.png)
-![image](https://user-images.githubusercontent.com/120092563/213916081-e2c60cd4-3b0a-4a96-9677-7f67ef2a4f8d.png)
+![image](https://user-images.githubusercontent.com/120092563/215772859-f5c05422-f408-451c-b326-d63db8f30f39.png)
+![image](https://user-images.githubusercontent.com/120092563/215774376-672c0ace-cb23-47a4-8132-9d0c90169dd6.png)
+
 
 ### 3 Dc motor
 
