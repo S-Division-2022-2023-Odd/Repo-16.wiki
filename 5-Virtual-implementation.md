@@ -20,6 +20,10 @@
 
 ![image](https://user-images.githubusercontent.com/120092563/214084131-32cadbcb-0942-4980-a024-e707c01149a5.png)
 
+### Assembled design
+
+![3d pic](https://user-images.githubusercontent.com/120099142/215769032-8a785dcd-a6a2-4cf6-bfb7-5d12dc62d8ee.png)
+
 
 
 ### Circuit diagram
