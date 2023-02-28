@@ -20,6 +20,7 @@
 
 
 ### Circuit diagram
+![image](https://user-images.githubusercontent.com/120092563/221933242-62d51b1c-d036-4e50-8abc-deafd52966bc.png)
 
 
 
