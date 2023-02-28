@@ -10,29 +10,17 @@
 
 ![image](https://user-images.githubusercontent.com/120092563/217609581-816093f3-d210-4fb2-b7f6-1b52ea106e05.png)
 
-### 3 Table for dc motor
 
-![image](https://user-images.githubusercontent.com/120092563/217610089-aed8ffa4-aa46-4627-ad94-80404bc2fd07.png)
+### 3 Assemble design
 
-### 4 Table for servo motor
+![image](https://user-images.githubusercontent.com/120092563/221928774-37c0d90c-1089-4e11-9f91-5957fa116672.png)
 
-![image](https://user-images.githubusercontent.com/120092563/217610810-3740807f-ecb9-49e3-b678-0862afb0702f.png)
+![image](https://user-images.githubusercontent.com/120092563/221929196-7c9084ef-1839-4c2c-9143-52350a3f92ce.png)
 
-### 5 Table for drum
-
-![image](https://user-images.githubusercontent.com/120092563/217611258-31164ace-1d45-4d3f-a226-38094b56f099.png)
-
-
-### 6 Assemble design
-
-![image](https://user-images.githubusercontent.com/120092563/217608393-f7abb00d-15ad-480c-91b9-937ffc8d765f.png)
-
-![image](https://user-images.githubusercontent.com/120092563/217608699-b7bf875a-5b5c-435d-8f60-99aa83584c15.png)
 
 
 ### Circuit diagram
 
-![image](https://user-images.githubusercontent.com/120092563/213879591-bc28dd97-2cef-4c79-a85b-fb229039fc78.png)
 
 
 ### Bill of material
