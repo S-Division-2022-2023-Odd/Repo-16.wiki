@@ -27,7 +27,7 @@ Sl.no | Components | Quantities | Operating voltage | Operating current of each 
 02 | Arduino mega 2560 | 1 | 5V | 100mA | 100×1=100mA
 03 | LED lighting | 1 | 3.6v | 30mA | 30x1=30mA
 04 | Dual-Channel Relay Module | 1 | 5V | 70mA | 70x1=70mA
--- | -- | -- | -- | -- | --
+
 * We Will use the adapter of 12V
 
 
